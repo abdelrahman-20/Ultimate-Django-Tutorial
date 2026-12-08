@@ -78,6 +78,17 @@ class CollectionViewSet_Revision(ModelViewSet):
         return Response(status=status.HTTP_204_NO_CONTENT)
 
 
+class ReviewViewSet_Revision(ModelViewSet):
+    def get_queryset(self):
+        return Review.objects.filter(product_id=self.kwargs["product_pk"])
+
+    def get_serializer_class(self):
+        return ReviewSerializer
+
+    def get_serializer_context(self):
+        return {"product_pk": self.kwargs["product_pk"]}
+
+
 """End of Revision"""
 
 """Collections Controllers"""
