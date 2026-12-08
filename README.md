@@ -218,7 +218,7 @@
 
 ---
 
-## Timing: `1:52:30`
+## Timing: `2:07:06`
 
 ---
 
@@ -255,9 +255,9 @@
 1:34:30 - Customizing Generic Views
 1:39:03 - ViewSets
 1:44:03 - Routers
-1:53:03 - Building the Reviews API <
+1:53:03 - Building the Reviews API
 1:57:11 - Nested Routers
-2:07:06 - Filtering
+2:07:06 - Filtering  <
 2:11:54 - Generic Filtering
 2:18:17 - Searching
 2:20:35 - Sorting
